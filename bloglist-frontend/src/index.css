@@ -1,0 +1,45 @@
+h1 {
+    color: green;
+    font-style: italic;
+}
+
+.notification {
+    color: green;
+    background: lightgrey;
+    font-size: 20px;
+    border-style: solid;
+    border-radius: 5px;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
+.error-message {
+    color: red;
+    background: lightgrey;
+    font-size: 20px;
+    border-style: solid;
+    border-radius: 5px;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
+.blog {
+    padding-top: 10px;
+    padding-left: 2px;
+    border: solid;
+    border-width: 1px;
+    margin-bottom: 5px;
+}
+
+.remove-btn {
+    background-color: red;
+    border-radius: 8px;
+}
+.nav-bar {
+    background-color: lightgray;
+    padding: 10px 0 10px 0;
+    margin-bottom: 5px;
+}
+Button {
+    margin-top: 10px;
+}
